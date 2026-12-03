@@ -2,7 +2,7 @@
 
 **Author:** Krishna Prasath P 
 
-**Register Number::** 26017238
+**Register Number:** 26017238
 
 **Department:** Information Technology
 
