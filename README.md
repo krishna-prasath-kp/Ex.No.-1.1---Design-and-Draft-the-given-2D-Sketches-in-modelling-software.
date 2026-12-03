@@ -1,14 +1,16 @@
 # Ex. No. 1.1: Design and Draft 2D Sketches in Modelling Software
 
 **Author:** Krishna Prasath P 
+
 **Register Number::** 26017238
+
 **Department:** Information Technology
 
-## Aim
+## AIM
 
 To sketch the given drawing with dimensions using the Fusion 360 tool.
 
-## Requirements
+## REQUIREMENTS
 
 | No. | Requirement |
 |-----|-------------|
@@ -17,7 +19,7 @@ To sketch the given drawing with dimensions using the Fusion 360 tool.
 | 3 | 16 GB of RAM (integrated graphics: 2 GB or more recommended) |
 | 4 | Internet: 2.5 Mbps or faster download, 500 Kbps or faster upload |
 
-## Procedure
+## PROCEDURE
 
 1. Open Autodesk Fusion 360 and create a new design file. Select the **Front view (XY plane)** and click **Create Sketch**.
 2. Draw a horizontal line of **47 mm** from the center point to the left, and another **47 mm** line to the right. These are the reference lines.
@@ -54,12 +56,12 @@ To sketch the given drawing with dimensions using the Fusion 360 tool.
 
 15. Switch to **Drawing** mode and plot the sketch in **ISO standard**.
 
-## Sketches
+## SKETCHES
 
 <img width="743" height="351" alt="image" src="https://github.com/user-attachments/assets/ca97d463-baae-4a5f-98b2-c39116776cfd" />
 
 
-## Output
+## OUTPUT
 
 <img width="753" height="541" alt="image" src="https://github.com/user-attachments/assets/7f15f410-7399-4fa0-b21c-3d70f5c9d356" />
 
