@@ -25,14 +25,14 @@ To sketch the given drawing with dimensions using the Fusion 360 tool.
 2. Draw a horizontal line of **47 mm** from the center point to the left, and another **47 mm** line to the right. These are the reference lines.
 3. At the center, draw two concentric circles using the **Center Diameter Circle** tool. Set their sizes to **Ø40 mm** and **Ø66 mm** with the **Sketch Dimension** tool.
 
-<img width="437" height="668" alt="image" src="https://github.com/user-attachments/assets/8aaff82c-f957-4630-8c9d-78a4eb48cc2a" />
+<img width="426" height="662" alt="image" src="https://github.com/user-attachments/assets/0cfeaa02-6172-41e6-8193-6326de0d4f7d" />
+
 
 
 4. Draw a small circle of **6 mm radius** near the central circles. Use the **Circular Pattern** command to make six equally spaced copies around the center.
 5. Use the **Trim** tool to remove the extra parts of the patterned circles and get the central profile. Check that the remaining arcs are properly placed and connected.
 
-<img width="252" height="417" alt="image" src="https://github.com/user-attachments/assets/7c3f6baf-8e1b-459a-a21f-805d91d2fd10" />
-
+<img width="248" height="417" alt="image" src="https://github.com/user-attachments/assets/4c94f5c2-7879-4b8c-a380-97ec6a3cda7e" />
 
 6. Draw the circles at the top, bottom and left side as shown in the reference drawing. Position them using the horizontal and vertical reference lines.
 
