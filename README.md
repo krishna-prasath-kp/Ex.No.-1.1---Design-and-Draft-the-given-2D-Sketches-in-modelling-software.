@@ -1,48 +1,70 @@
-# Ex.No.-1.1-Design and Draft the given 2D Sketches in modelling software.
+# Ex. No. 1.1: Design and Draft 2D Sketches in Modelling Software
 
-## AIM
+**Author:** Krishna Prasath P 
+**Register Number::** 26017238
+**Department:** Information Technology
 
-To sketch the given drawing with dimensions using fusion 360 tool.
+## Aim
 
-## REQUIREMENTS
+To sketch the given drawing with dimensions using the Fusion 360 tool.
 
-  1. Autodesk fusion 360
-  2. Windows 10
-  3. 16 GB of RAM (integrated graphics recommend 2 GB or more)
-  4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
-  
-## PROCEDURE
+## Requirements
 
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+| No. | Requirement |
+|-----|-------------|
+| 1 | Autodesk Fusion 360 |
+| 2 | Windows 10 |
+| 3 | 16 GB of RAM (integrated graphics: 2 GB or more recommended) |
+| 4 | Internet: 2.5 Mbps or faster download, 500 Kbps or faster upload |
 
-![image](https://user-images.githubusercontent.com/113594316/198206497-ca83d495-119b-45cd-b43d-8ca3ea7e9544.png)
+## Procedure
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+1. Open Autodesk Fusion 360 and create a new design file. Select the **Front view (XY plane)** and click **Create Sketch**.
+2. Draw a horizontal line of **47 mm** from the center point to the left, and another **47 mm** line to the right. These are the reference lines.
+3. At the center, draw two concentric circles using the **Center Diameter Circle** tool. Set their sizes to **Ø40 mm** and **Ø66 mm** with the **Sketch Dimension** tool.
 
-![image](https://user-images.githubusercontent.com/113594316/198206562-68463016-3f32-4a87-aa5b-7a17dd023b31.png)
-
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198206621-6348e8a3-4bbd-4a1f-96d3-db16fbf933d9.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198206639-31c4bdb5-b13e-4106-bcf5-125c294aa03e.png)
-
-7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198206697-2e3ead2b-7d1e-436e-bc36-aa2e73c1e78e.png)
-
-![image](https://user-images.githubusercontent.com/113594316/198206721-8ad45462-2675-4be2-964f-621c8fc4490e.png)
+<img width="437" height="668" alt="image" src="https://github.com/user-attachments/assets/8aaff82c-f957-4630-8c9d-78a4eb48cc2a" />
 
 
-## SKETCHS
-![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
+4. Draw a small circle of **6 mm radius** near the central circles. Use the **Circular Pattern** command to make six equally spaced copies around the center.
+5. Use the **Trim** tool to remove the extra parts of the patterned circles and get the central profile. Check that the remaining arcs are properly placed and connected.
 
-## OUTPUT
+<img width="252" height="417" alt="image" src="https://github.com/user-attachments/assets/7c3f6baf-8e1b-459a-a21f-805d91d2fd10" />
 
 
-## RESULT
-Thus the given sketch is drawn and drafted using fusion 360 tool.
+6. Draw the circles at the top, bottom and left side as shown in the reference drawing. Position them using the horizontal and vertical reference lines.
+
+<img width="657" height="672" alt="image" src="https://github.com/user-attachments/assets/bddbe0f9-c449-4edb-9a56-c729c2b5cbef" />
+
+
+7. Draw a **Ø128 mm** circle and make it tangent to the top circle and the middle circular region. Trim the unwanted part of this large circle.
+8. Draw a **Ø40 mm** circle between the middle region and the left-side circle. Make it tangent to both and trim the extra part to form the connecting curve.
+9. In the same way, draw the **Ø20 mm** and **Ø40 mm** circles between the left-side and bottom circles. Place them using tangent relationships and the given dimensions.
+10. Trim all the remaining extra circles and arcs so that only the outer profile is left. Make sure the curves join smoothly without breaks.
+
+<img width="537" height="362" alt="image" src="https://github.com/user-attachments/assets/0316a126-912e-4cbb-9731-3fda5ad19233" />
+
+
+11. Check the left-side geometry and add the needed constraints (**tangent, coincident, horizontal, vertical**) so the sketch stays fixed in shape and position.
+12. Select the finished left-side geometry and use the **Mirror** command to copy it to the right side, with the central vertical line as the mirror axis.
+13. After mirroring, trim any overlapping or extra parts. Check that all circles, arcs and curves match the dimensions and shape in the reference drawing.
+14. Do a final check of the whole sketch for correct dimensions, curves and constraints. Click **Finish Sketch** and save the file with the required name.
+
+<img width="596" height="370" alt="image" src="https://github.com/user-attachments/assets/a3a7fb60-67ca-4af1-9641-1b406163dd92" />
+
+15. Switch to **Drawing** mode and plot the sketch in **ISO standard**.
+
+## Sketches
+
+<img width="743" height="351" alt="image" src="https://github.com/user-attachments/assets/ca97d463-baae-4a5f-98b2-c39116776cfd" />
+
+
+## Output
+
+<img width="753" height="541" alt="image" src="https://github.com/user-attachments/assets/7f15f410-7399-4fa0-b21c-3d70f5c9d356" />
+
+
+## Result
+
+Thus, the given sketch was successfully drawn and drafted using the Fusion 360 tool.
+
